@@ -4,7 +4,7 @@
   "repo": "joseki-korea/manufacturing-ai-week5",
   "updated": "2026-11-08",
   "device_scope": "all",
-  "total_documents": 61,
+  "total_documents": 63,
   "documents": [
     {
       "id": "manufacturing-ai-week5/AGENTS.md",
@@ -21,7 +21,7 @@
       "status": "DRAFT",
       "updated": "2026-11-07",
       "source_of_truth": "docs/agents/codex-role.md",
-      "sha8": "e1514efb"
+      "sha8": "c73b8ffc"
     },
     {
       "id": "manufacturing-ai-week5/ARCHITECTURE.md",
@@ -37,7 +37,7 @@
       "status": "DRAFT",
       "updated": "2026-11-07",
       "source_of_truth": "docs/ARCHITECTURE.md",
-      "sha8": "31953e08"
+      "sha8": "ab721a20"
     },
     {
       "id": "manufacturing-ai-week5/CLAUDE.md",
@@ -54,7 +54,7 @@
       "status": "DRAFT",
       "updated": "2026-11-07",
       "source_of_truth": "docs/agents/claude-role.md",
-      "sha8": "3b021920"
+      "sha8": "b3bde2e4"
     },
     {
       "id": "manufacturing-ai-week5/GEMINI.md",
@@ -87,7 +87,7 @@
       "status": "DRAFT",
       "updated": "2026-11-07",
       "source_of_truth": "docs/RULES.md",
-      "sha8": "26cf5f5b"
+      "sha8": "142c399a"
     },
     {
       "id": "joseki-korea-manufacturing-ai-week5/assets/README",
@@ -268,7 +268,7 @@
       "status": "DRAFT",
       "updated": "2026-11-07",
       "source_of_truth": "vault main rules/INDEX.md (Rule 01)",
-      "sha8": "adf2e8c7"
+      "sha8": "49ff2bb3"
     },
     {
       "id": "joseki-korea-manufacturing-ai-week5/docs/RULES",
@@ -284,7 +284,7 @@
       "status": "DRAFT",
       "updated": "2026-11-07",
       "source_of_truth": "vault main rules/INDEX.md",
-      "sha8": "8dd8220e"
+      "sha8": "0e6e824d"
     },
     {
       "id": "manufacturing-ai-week5/docs/agents/README.md",
@@ -961,6 +961,38 @@
       "updated": "2026-11-08",
       "source_of_truth": ".github/README.md",
       "sha8": "0452656d"
+    },
+    {
+      "id": "manufacturing-ai-week5/docs/MODEL-SESSION-RULES.md",
+      "title": "Model Session Rules and Operational Placement",
+      "path": "docs/MODEL-SESSION-RULES.md",
+      "repo": "joseki-korea/manufacturing-ai-week5",
+      "device_scope": "all",
+      "doc_type": "rules",
+      "tags": [
+        "rules",
+        "sessions"
+      ],
+      "status": "DRAFT",
+      "updated": "2026-11-08",
+      "source_of_truth": "docs/MODEL-SESSION-RULES.md",
+      "sha8": "fec115a5"
+    },
+    {
+      "id": "manufacturing-ai-week5/docs/PM.md",
+      "title": "Project Management and Milestone Planning",
+      "path": "docs/PM.md",
+      "repo": "joseki-korea/manufacturing-ai-week5",
+      "device_scope": "all",
+      "doc_type": "roles",
+      "tags": [
+        "pm",
+        "sessions"
+      ],
+      "status": "DRAFT",
+      "updated": "2026-11-08",
+      "source_of_truth": "docs/PM.md",
+      "sha8": "d5c92c67"
     }
   ],
   "docs": [
